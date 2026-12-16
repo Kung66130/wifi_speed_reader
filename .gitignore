@@ -1,0 +1,13 @@
+﻿.env
+.env.*
+*.key
+*.pem
+node_modules/
+__pycache__/
+dist/
+dist_new/
+build/
+build_new/
+rust_monitor/target/
+*.zip
+
